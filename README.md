@@ -9,14 +9,14 @@ L'application permet de gérer les clients, les véhicules, les réservations, l
 ## Technologies utilisées
 
 - **PHP** : développement côté serveur (programmation procédurale).
-- **MySQL** : gestion de la base de données.
-- **PDO** : connexion entre PHP et MySQL.
+- **MySQL / MariaDB** : gestion de la base de données.
+- **PDO** : connexion entre PHP et la base de données.
 - **HTML5** : structure des pages web.
 - **CSS3** : mise en forme de l'interface.
 
 ## Configuration de la base de données
 
-Le projet utilise MySQL et PDO pour gérer la connexion à la base de données.
+Le projet utilise PDO pour établir une connexion sécurisée à la base de données.
 
 ## Structure de la base de données
 
@@ -75,7 +75,7 @@ La base de données temporaire utilisée pour ce test a été supprimée après 
 ### Prérequis
 
 - PHP 8 ou version supérieure.
-- MySQL 8.
+- MySQL 8 ou MariaDB 10.11.
 - L'extension PDO MySQL activée.
 
 ### Installation
@@ -93,24 +93,4 @@ La base de données temporaire utilisée pour ce test a été supprimée après 
    - Utilisateur : `root`
    - Mot de passe : à configurer selon l'environnement local.
 
-**Sécurité :** Le fichier `config/db.php` contient les informations locales de connexion. Il est exclu du suivi Git à l'aide de `.gitignore` afin de ne pas exposer les identifiants de la base de données.
-
-## Structure du projet
-
-```text
-Kari II/
-├── clients/
-├── config/
-├── database/
-├── entretiens/
-├── includes/
-├── paiements/
-├── reservations/
-├── vehicules/
-├── index.php
-└── README.md
-```
-
-## État du projet
-
-Projet en cours de développement.
+**Sécurité :** Le fichier `config/db.php` contient les informations locales de connexion. Il est exclu du suivi Git à l'aide de `.gitignore` afin de ne pas expos
