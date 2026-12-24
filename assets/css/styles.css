@@ -1,0 +1,186 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: cornflowerblue;
+    display: flex;
+    justify-content: space-between;
+    min-height: 60px;
+    align-items: center;
+    border-bottom: solid 5px  rgb(68, 120, 218);
+}
+
+body{
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(97, 138, 168);
+}
+
+#client-logo{
+    margin-left: 10px;
+}
+
+#client-title{
+    font-family: "Franklin Gothic Medium", Arial, sans-serif;
+    font-size: 50px;
+    margin: 40px;
+    color: #14213D;
+     -webkit-text-stroke: 1px black;
+}
+
+#nav-container{
+    padding: 5px;
+}
+
+#Acceuil-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+#Clients-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+#Véhicules-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+#Réservations-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+#Paiements-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+#Entretiens-nav{
+    font-family: 'Inter', sans-serif;
+    padding: 10px;
+    font-weight: 900;
+}
+
+#form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.inputs{
+    min-width: 100vh;
+    margin: 10px;
+    height: 30px;
+    border-radius: 20px;
+    border: solid black 1px;   
+}
+
+.labels{
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+}
+
+#form button{
+    max-width: 200vh;
+    min-width: 100vh;
+    height: 40px;
+    border-radius: 20px;
+    background-color: #2E7D32;
+    border: solid #2E7D32 1px;
+    color: white;
+    font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    margin: 10px;
+    -webkit-text-stroke: 1px black;
+}
+
+.error-message{
+    color: rgb(196, 13, 13);
+    font-family: 'Trebuchet MS', sans-serif;
+    animation: hideMessage 4s forwards;
+    margin: 30px;
+}
+
+@keyframes hideMessage {
+    0%, 80% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+.successMessage{
+    color: green;
+    background-color: rgb(213, 255, 213);
+    border-bottom:solid green 3px;
+    border-bottom-right-radius: 5px;
+    border-bottom-left-radius: 5px;
+}
+
+#liste-title{
+    display: flex;
+    justify-content: center;
+    font-family: "Franklin Gothic Medium", Arial, sans-serif;
+    font-size: 50px;
+    margin: 40px;
+    color: #14213D;
+     -webkit-text-stroke: 1px black;
+}
+
+#client-table{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-style: italic;
+}
+
+#client-table thead{
+    margin-right: 265px;
+    background-color: #14213D;
+    color: white;
+    border-top-right-radius: 20px;
+    border-top-left-radius: 20px;
+}
+
+#client-table tbody{
+    border: solid black 1px;
+    background-color: #14213D;
+    color: white;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+#client-table th{
+    padding: 20px;
+    width: 90px;
+}
+
+#client-table td{
+    width: 90px;
+    padding: 20px;
+}
+
+#client-table button{
+    width: 90px;
+    height: 30px;
+    border-radius: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+#button-modifier{
+    background-color: #F57C00;
+}
+
+#button-supprimer{
+    background-color: #D32F2f;
+}

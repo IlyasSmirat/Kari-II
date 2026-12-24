@@ -80,9 +80,13 @@ La base de données temporaire utilisée pour ce test a été supprimée après 
 
 ### Installation
 
-1. Créer une base de données nommée `kraya`.
-2. Importer le fichier `database/base.sql`.
-3. Configurer les paramètres de connexion dans `config/db.php` :
+1. Importer le fichier `database/base.sql` pour créer la base de données `kraya` et ses cinq tables.
+
+   ```bash
+   mysql -u root -p < database/base.sql
+   ```
+
+2. Configurer les paramètres de connexion dans `config/db.php` :
    - Hôte : `127.0.0.1`
    - Port : `3306`
    - Nom de la base de données : `kraya`
